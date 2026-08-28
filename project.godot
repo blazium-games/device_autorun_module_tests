@@ -1,0 +1,9 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="device_autorun_module_tests"
+config/features=PackedStringArray("4.4", "Forward Plus")
+run/main_scene="res://examples/main.tscn"
